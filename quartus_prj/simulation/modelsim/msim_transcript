@@ -1,0 +1,273 @@
+# Reading C:/altera/13.1/modelsim_ase/tcl/vsim/pref.tcl 
+# do i2c_run_msim_rtl_verilog.do 
+# if {[file exists rtl_work]} {
+# 	vdel -lib rtl_work -all
+# }
+# vlib rtl_work
+# vmap work rtl_work
+# Copying C:\altera\13.1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini
+# Modifying modelsim.ini
+# ** Warning: Copied C:\altera\13.1\modelsim_ase\win32aloem/../modelsim.ini to modelsim.ini.
+#          Updated modelsim.ini.
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/temp_cal.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module temp_cal
+# 
+# Top level modules:
+# 	temp_cal
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/segment7.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module segment7
+# 
+# Top level modules:
+# 	segment7
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module move
+# 
+# Top level modules:
+# 	move
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/main_extend.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module main_extend
+# 
+# Top level modules:
+# 	main_extend
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/decoder.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module decoder
+# 
+# Top level modules:
+# 	decoder
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/cmp.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module cmp
+# 
+# Top level modules:
+# 	cmp
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module bin_to_bcd
+# 
+# Top level modules:
+# 	bin_to_bcd
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module bmp_ctrl
+# ** Warning: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v(22): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v(23): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v(24): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v(25): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v(26): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v(27): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# ** Warning: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v(28): (vlog-2600) [RDGN] - Redundant digits in numeric literal.
+# 
+# 
+# Top level modules:
+# 	bmp_ctrl
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/key_filter.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module key_filter
+# 
+# Top level modules:
+# 	key_filter
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_eeprom.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module i2c_eeprom
+# 
+# Top level modules:
+# 	i2c_eeprom
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_rw_data.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module i2c_rw_data
+# 
+# Top level modules:
+# 	i2c_rw_data
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl {C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_ctrl.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module i2c_ctrl
+# 
+# Top level modules:
+# 	i2c_ctrl
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data {C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data/fifo_data.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module fifo_data
+# 
+# Top level modules:
+# 	fifo_data
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits {C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits/fifo_data_16bits.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module fifo_data_16bits
+# 
+# Top level modules:
+# 	fifo_data_16bits
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data {C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data/sram_data.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module sram_data
+# 
+# Top level modules:
+# 	sram_data
+# 
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim {C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module tb_i2c_eeprom
+# 
+# Top level modules:
+# 	tb_i2c_eeprom
+# vlog -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim {C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/M24LC64.v}
+# Model Technology ModelSim ALTERA vlog 10.1d Compiler 2012.11 Nov  2 2012
+# -- Compiling module M24LC64
+# 
+# Top level modules:
+# 	M24LC64
+# 
+# vsim -t 1ps -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneiii_ver -L rtl_work -L work -voptargs="+acc"  tb_i2c_eeprom
+# vsim -L altera_ver -L lpm_ver -L sgate_ver -L altera_mf_ver -L altera_lnsim_ver -L cycloneiii_ver -L rtl_work -L work -voptargs=\"+acc\" -t 1ps tb_i2c_eeprom 
+# Loading work.tb_i2c_eeprom
+# Loading work.i2c_eeprom
+# Loading work.key_filter
+# Loading work.bmp_ctrl
+# Loading work.i2c_rw_data
+# Loading work.fifo_data
+# Loading altera_mf_ver.scfifo
+# Loading altera_mf_ver.ALTERA_DEVICE_FAMILIES
+# Loading work.fifo_data_16bits
+# Loading work.i2c_ctrl
+# Loading work.temp_cal
+# Loading work.sram_data
+# Loading altera_mf_ver.altsyncram
+# Loading altera_mf_ver.ALTERA_MF_MEMORY_INITIALIZATION
+# Loading work.main_extend
+# Loading work.bin_to_bcd
+# Loading work.move
+# Loading work.cmp
+# Loading work.decoder
+# Loading work.segment7
+# Loading work.M24LC64
+# ** Warning: (vsim-3017) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Too few port connections. Expected 15, found 10.
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst
+# ** Error: (vsim-3063) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): Port 'ds' not found in the connected module (5th connection).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst
+# ** Error: (vsim-3063) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): Port 'oe' not found in the connected module (6th connection).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst
+# ** Error: (vsim-3063) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): Port 'shcp' not found in the connected module (7th connection).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst
+# ** Error: (vsim-3063) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): Port 'stcp' not found in the connected module (8th connection).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'data_out2'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'data_out3'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'data_out4'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'sda_out_test'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'ack_test'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'sda_en_test'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'sda_in_test'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'test'.
+# 
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v(59): [TFMPC] - Missing connection for port 'test_time'.
+# 
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_rw_data.v(217): [PCDPC] - Port size (5 or 5) does not match connection size (8) for port 'usedw'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data/fifo_data.v(45).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/i2c_rw_data_inst/fifo_data_inst
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_rw_data.v(227): [PCDPC] - Port size (3 or 3) does not match connection size (8) for port 'usedw'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits/fifo_data_16bits.v(45).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/i2c_rw_data_inst/fifo_data_16bits_inst
+# ** Warning: (vsim-3017) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_eeprom.v(180): [TFMPC] - Too few port connections. Expected 5, found 4.
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst
+# ** Warning: (vsim-3722) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_eeprom.v(180): [TFMPC] - Missing connection for port 'dp'.
+# 
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(9): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b1
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(9): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b1
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(10): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b2
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(10): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b2
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(11): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b3
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(11): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b3
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(12): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b4
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(12): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b4
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(14): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b5
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(14): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b5
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(15): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b6
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(15): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b6
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(16): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b7
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(16): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b7
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(17): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b8
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(17): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b8
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(19): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b9
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(19): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b9
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(20): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b10
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(20): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b10
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(21): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b11
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(21): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b11
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(22): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_in'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(2).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b12
+# ** Warning: (vsim-3015) C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v(22): [PCDPC] - Port size (28 or 28) does not match connection size (24) for port 'data_out'. The port definition is at: C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v(3).
+# 
+#         Region: /tb_i2c_eeprom/i2c_eeprom_inst/main_extend_inst/b1/b12
+# Error loading design
+# Error: Error loading design 
+#        Pausing macro execution 
+# MACRO ./i2c_run_msim_rtl_verilog.do PAUSED at line 27

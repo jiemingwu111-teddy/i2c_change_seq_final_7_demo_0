@@ -1,0 +1,5 @@
+Info (10281): Verilog HDL Declaration information at bmp_ctrl.v(8): object "start" differs only in case from object "START" in the same scope
+Info (10281): Verilog HDL Declaration information at bmp_ctrl.v(9): object "stop" differs only in case from object "STOP" in the same scope
+Info (10281): Verilog HDL Declaration information at bmp_ctrl.v(16): object "rd_cal_data_num" differs only in case from object "RD_CAL_DATA_NUM" in the same scope
+Info (10281): Verilog HDL Declaration information at i2c_ctrl.v(13): object "wr_data" differs only in case from object "WR_DATA" in the same scope
+Info (10281): Verilog HDL Declaration information at i2c_ctrl.v(22): object "rd_data" differs only in case from object "RD_DATA" in the same scope

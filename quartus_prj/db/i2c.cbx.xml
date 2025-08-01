@@ -1,0 +1,10 @@
+<?xml version="1.0" ?>
+<LOG_ROOT>
+	<PROJECT NAME="i2c">
+		<CBX_INST_ENTRY INSTANCE_NAME="|i2c_eeprom|temp_cal:temp_cal_inst|lpm_divide:Div0" CBX_FILE_NAME="lpm_divide_cjm.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|i2c_eeprom|temp_cal:temp_cal_inst|lpm_mult:Mult0" CBX_FILE_NAME="mult_ubt.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|i2c_eeprom|i2c_rw_data:i2c_rw_data_inst|fifo_data:fifo_data_inst|scfifo:scfifo_component" CBX_FILE_NAME="scfifo_ug21.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|i2c_eeprom|i2c_rw_data:i2c_rw_data_inst|fifo_data_16bits:fifo_data_16bits_inst|scfifo:scfifo_component" CBX_FILE_NAME="scfifo_vg21.tdf"/>
+		<CBX_INST_ENTRY INSTANCE_NAME="|i2c_eeprom|temp_cal:temp_cal_inst|sram_data:sram_data_inst|altsyncram:altsyncram_component" CBX_FILE_NAME="altsyncram_61g1.tdf"/>
+	</PROJECT>
+</LOG_ROOT>

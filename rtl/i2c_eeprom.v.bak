@@ -1,0 +1,151 @@
+module  i2c_eeprom
+(
+    input wire sys_clk,
+    input wire sys_rst_n,
+    input wire key_start,
+    input wire key_stop, 
+
+    output wire ds,
+    output wire oe,
+    output wire shcp,
+    output wire stcp,
+    output wire i2c_scl,
+    inout wire i2c_sda
+
+);
+
+parameter CNT_MAX =  20'd999_999;
+
+
+wire            start       ;
+wire            stop        ;
+wire            i2c_start   ;
+wire            wr_en       ;
+wire    [15:0]  byte_addr   ;
+wire    [7:0]   wr_data     ;
+wire            rd_en       ; 
+wire    [7:0]   fifo_data   ;
+wire    [7:0]   rd_data     ;
+wire            i2c_end     ;
+wire            i2c_clk     ;
+wire            write_valid ; 
+wire            read_valid  ; 
+wire    [15:0]  reg_addr    ; 
+wire    [7:0]   wr_data_out ; 
+wire    [7:0]   data_num_out; 
+wire            rw_end      ;
+
+key_filter     
+#(
+    .CNT_MAX(CNT_MAX)
+)
+key_filter_wr
+(
+    .sys_clk    (sys_clk),  
+    .sys_rst_n  (sys_rst_n),  
+    .key_in     (key_start),  
+
+    .key_flag   (start)   
+);
+
+
+key_filter  
+#(
+    .CNT_MAX(CNT_MAX)
+)
+key_filter_rd
+(
+    .sys_clk    (sys_clk    ),  
+    .sys_rst_n  (sys_rst_n  ),  
+    .key_in     (key_stop   ),  
+
+    .key_flag   (stop)   
+);
+
+bmp_ctrl    bmp_ctrl_inst
+(
+    .sys_clk         (sys_clk  ),
+    .sys_rst_n       (sys_rst_n),
+    .i2c_end         (i2c_end  ),
+    .i2c_clk         (i2c_clk  ),
+    .rw_end          (rw_end   ),
+    .start           (start    ),
+    .stop            (stop     ),
+    
+    .write_valid     (write_valid  ), 
+    .read_valid      (read_valid   ), 
+    .reg_addr        (reg_addr     ), 
+    .wr_data_out     (wr_data_out  ),
+    .data_num_out    (data_num_out )  
+);    
+
+
+i2c_rw_data i2c_rw_data_inst
+(
+    .sys_clk     (sys_clk),
+    .sys_rst_n   (sys_rst_n),
+    .rd_data     (rd_data),
+    .i2c_end     (i2c_end),
+    .i2c_clk     (i2c_clk),
+
+    .wr_valid       (write_valid),
+    .rd_valid       (read_valid),
+    .reg_addr       (reg_addr),
+    .wr_data_input  (wr_data_out),
+    .data_num_in    (data_num_out),
+    
+    .i2c_start   (i2c_start),
+    .wr_en       (wr_en),
+    .byte_addr   (byte_addr),
+    .wr_data     (wr_data),
+    .rd_en       (rd_en),      
+    .fifo_data   (fifo_data),
+    .rw_end      (rw_end),
+);
+
+i2c_ctrl
+#(
+	.DEVICE_ADDR	    (7'b1010_011) ,
+	.SYS_CLK_FREQ	(26'd50_000_000),
+	.SCL_FREQ		(18'd250_000)		
+)
+i2c_ctrl_inst
+(
+	.sys_clk		(sys_clk),
+	.sys_rst_n      (sys_rst_n),
+	.i2c_start      (i2c_start),
+	.wr_en		    (wr_en),
+	.byte_addr	    (byte_addr),
+	.wr_data		(wr_data),
+	.rd_en		    (rd_en),
+	.addr_num	    (1'b1),
+
+	//rd_num		,
+
+	.i2c_scl		(i2c_scl),
+	.i2c_sda		(i2c_sda),
+	.rd_data		(rd_data),
+	.i2c_end		(i2c_end),
+	.i2c_clk		(i2c_clk)
+);
+
+
+
+seg_595_dynamic seg_595_dynamic_inst
+(
+    .sys_clk     (sys_clk   ), 
+    .sys_rst_n   (sys_rst_n ), 
+    .data        (fifo_data   ), 
+    .point       (      ), 
+    .sign        (      ), 
+    .seg_en      (1'b1), 
+
+    .ds          (ds  ), 
+    .oe          (oe  ), 
+    .shcp        (shcp),
+    .stcp        (stcp)
+);
+
+
+
+endmodule

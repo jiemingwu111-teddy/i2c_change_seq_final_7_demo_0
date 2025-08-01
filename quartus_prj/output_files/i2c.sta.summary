@@ -1,0 +1,221 @@
+------------------------------------------------------------
+TimeQuest Timing Analyzer Summary
+------------------------------------------------------------
+
+Type  : Slow 1200mV 85C Model Setup 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -3.215
+TNS   : -335.620
+
+Type  : Slow 1200mV 85C Model Setup 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -2.771
+TNS   : -356.533
+
+Type  : Slow 1200mV 85C Model Setup 'sys_rst_n'
+Slack : -2.764
+TNS   : -10.627
+
+Type  : Slow 1200mV 85C Model Setup 'sys_clk'
+Slack : -2.709
+TNS   : -127.746
+
+Type  : Slow 1200mV 85C Model Hold 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -0.522
+TNS   : -2.477
+
+Type  : Slow 1200mV 85C Model Hold 'sys_clk'
+Slack : -0.091
+TNS   : -0.146
+
+Type  : Slow 1200mV 85C Model Hold 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : 0.319
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Hold 'sys_rst_n'
+Slack : 2.400
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'sys_clk'
+Slack : -0.070
+TNS   : -0.580
+
+Type  : Slow 1200mV 85C Model Recovery 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : 0.109
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Recovery 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : 0.169
+TNS   : 0.000
+
+Type  : Slow 1200mV 85C Model Removal 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -0.704
+TNS   : -7.860
+
+Type  : Slow 1200mV 85C Model Removal 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -0.542
+TNS   : -15.636
+
+Type  : Slow 1200mV 85C Model Removal 'sys_clk'
+Slack : -0.205
+TNS   : -12.260
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'sys_clk'
+Slack : -3.000
+TNS   : -73.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'sys_rst_n'
+Slack : -3.000
+TNS   : -3.000
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -2.174
+TNS   : -231.392
+
+Type  : Slow 1200mV 85C Model Minimum Pulse Width 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -2.174
+TNS   : -176.480
+
+Type  : Slow 1200mV 0C Model Setup 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -2.845
+TNS   : -288.221
+
+Type  : Slow 1200mV 0C Model Setup 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -2.385
+TNS   : -297.533
+
+Type  : Slow 1200mV 0C Model Setup 'sys_clk'
+Slack : -2.373
+TNS   : -108.624
+
+Type  : Slow 1200mV 0C Model Setup 'sys_rst_n'
+Slack : -2.327
+TNS   : -8.957
+
+Type  : Slow 1200mV 0C Model Hold 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -0.375
+TNS   : -1.552
+
+Type  : Slow 1200mV 0C Model Hold 'sys_clk'
+Slack : -0.145
+TNS   : -0.249
+
+Type  : Slow 1200mV 0C Model Hold 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : 0.313
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Hold 'sys_rst_n'
+Slack : 2.127
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'sys_clk'
+Slack : -0.039
+TNS   : -0.278
+
+Type  : Slow 1200mV 0C Model Recovery 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : 0.059
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Recovery 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : 0.131
+TNS   : 0.000
+
+Type  : Slow 1200mV 0C Model Removal 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -0.540
+TNS   : -5.049
+
+Type  : Slow 1200mV 0C Model Removal 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -0.372
+TNS   : -6.775
+
+Type  : Slow 1200mV 0C Model Removal 'sys_clk'
+Slack : -0.147
+TNS   : -8.568
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'sys_clk'
+Slack : -3.000
+TNS   : -73.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'sys_rst_n'
+Slack : -3.000
+TNS   : -3.000
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -2.174
+TNS   : -231.392
+
+Type  : Slow 1200mV 0C Model Minimum Pulse Width 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -2.174
+TNS   : -176.480
+
+Type  : Fast 1200mV 0C Model Setup 'sys_rst_n'
+Slack : -1.590
+TNS   : -6.120
+
+Type  : Fast 1200mV 0C Model Setup 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -1.419
+TNS   : -118.931
+
+Type  : Fast 1200mV 0C Model Setup 'sys_clk'
+Slack : -1.093
+TNS   : -42.801
+
+Type  : Fast 1200mV 0C Model Setup 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -1.073
+TNS   : -107.735
+
+Type  : Fast 1200mV 0C Model Hold 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -0.245
+TNS   : -1.030
+
+Type  : Fast 1200mV 0C Model Hold 'sys_clk'
+Slack : -0.085
+TNS   : -0.159
+
+Type  : Fast 1200mV 0C Model Hold 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : 0.168
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Hold 'sys_rst_n'
+Slack : 1.790
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'sys_clk'
+Slack : -0.188
+TNS   : -9.027
+
+Type  : Fast 1200mV 0C Model Recovery 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : 0.266
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Recovery 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : 0.313
+TNS   : 0.000
+
+Type  : Fast 1200mV 0C Model Removal 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -0.302
+TNS   : -2.498
+
+Type  : Fast 1200mV 0C Model Removal 'sys_clk'
+Slack : -0.277
+TNS   : -18.608
+
+Type  : Fast 1200mV 0C Model Removal 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -0.213
+TNS   : -2.401
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'sys_clk'
+Slack : -3.000
+TNS   : -76.893
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'sys_rst_n'
+Slack : -3.000
+TNS   : -3.939
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'i2c_ctrl:i2c_ctrl_inst|i2c_clk'
+Slack : -1.000
+TNS   : -222.000
+
+Type  : Fast 1200mV 0C Model Minimum Pulse Width 'temp_cal:temp_cal_inst|i2c_clk'
+Slack : -1.000
+TNS   : -153.000
+
+------------------------------------------------------------

@@ -1,0 +1,346 @@
+m255
+K3
+13
+cModel Technology
+Z0 dC:\Users\User\Desktop\i2c_change_seq_final_7\quartus_prj\simulation\modelsim
+vbin_to_bcd
+IVhOjg^9n0IMIeH0HLP7:n3
+V6=O04Cf=CE[D[AdIbbZ4l3
+Z1 dC:\Users\User\Desktop\i2c_change_seq_final_7\quartus_prj\simulation\modelsim
+w1748267380
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v
+L0 1
+Z2 OV;L;10.1d;51
+r1
+31
+Z3 o-vlog01compat -work work -O0
+Z4 !s92 -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited -O0
+!i10b 1
+!s100 OLolTDeck:>L@3J1MLa?03
+!s85 0
+!s108 1748789542.682000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/bin_to_bcd.v|
+!s101 -O0
+vbmp_ctrl
+IVz4S:QVVFNPL8K[>?G9^W1
+VnCN:@;nj=:EXS]U:K>=731
+R1
+w1748789113
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v
+L0 1
+R2
+r1
+31
+R3
+Z5 !s92 -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl -O0
+!i10b 1
+!s100 ZMQ[b_ND`jb`H06WJ`ehJ1
+!s85 0
+!s108 1748789542.720000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/bmp_ctrl.v|
+!s101 -O0
+vcmp
+InnVlURUH<AYS<WP:Q^0`c3
+VUZcdG[4`[k[8BDcm?=C@73
+R1
+w1747831161
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/cmp.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/cmp.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 jIclFRRl22O]eIiLcCXK20
+!s85 0
+!s108 1748789542.643000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/cmp.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/cmp.v|
+!s101 -O0
+vdecoder
+IMNOZ7Y^ib>bbB^D0le[=d3
+VZ:Q4Q>D3TTmIBen>@m^KJ0
+R1
+w1745897478
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/decoder.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/decoder.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 ]_>gC0:^IaFRIDDg9X4bV0
+!s85 0
+!s108 1748789542.607000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/decoder.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/decoder.v|
+!s101 -O0
+vfifo_data
+I2oH`g_TB8lULjFSCPGeXm2
+Ve5BnJ^?TZM<Yf9O9Snz]W3
+R1
+w1748250574
+8C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data/fifo_data.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data/fifo_data.v
+L0 39
+R2
+r1
+31
+R3
+!i10b 1
+!s100 mV:a1JLPX5fhPO1Pk1Qcf2
+!s85 0
+!s108 1748789542.938000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data/fifo_data.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data|C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data/fifo_data.v|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data -O0
+vfifo_data_16bits
+I?Q`lVnSUIPQ^:6<<VCcRh2
+V]XnZ@GGJJG<ePUzkYIaBR2
+R1
+w1748250600
+8C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits/fifo_data_16bits.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits/fifo_data_16bits.v
+L0 39
+R2
+r1
+31
+R3
+!i10b 1
+!s100 fIF4kEnlO5nkicj>iM7O=2
+!s85 0
+!s108 1748789542.983000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits/fifo_data_16bits.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits|C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits/fifo_data_16bits.v|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/fifo_data_16bits -O0
+vi2c_ctrl
+IG6k]47UWWW1D5ZZAG`0l03
+VP6JhPa1`]1_`CAcU=TZ9]2
+R1
+w1748755532
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_ctrl.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_ctrl.v
+L0 1
+R2
+r1
+31
+R3
+R5
+!i10b 1
+!s100 b70CJd4=58ggJ_c_7JiiH0
+!s85 0
+!s108 1748789542.894000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_ctrl.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_ctrl.v|
+!s101 -O0
+vi2c_eeprom
+I`zcCk<EBgH[CYPQ7=GTK00
+V9BoY[2Slz60[_OEH;fJ0_0
+R1
+w1748789025
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_eeprom.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_eeprom.v
+L0 1
+R2
+r1
+31
+R3
+R5
+!i10b 1
+!s100 @]5mT3lPg<AFYj;B1giT20
+!s85 0
+!s108 1748789542.802000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_eeprom.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_eeprom.v|
+!s101 -O0
+vi2c_rw_data
+IEmff<TO;nDGaR56cBQ^T;2
+VZ`zn68A5]F5@H<AMZ@>cO1
+R1
+w1748765212
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_rw_data.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_rw_data.v
+L0 1
+R2
+r1
+31
+R3
+R5
+!i10b 1
+!s100 2=NO4B:DW@aLh6D_[9`ab3
+!s85 0
+!s108 1748789542.849000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_rw_data.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/i2c_rw_data.v|
+!s101 -O0
+vkey_filter
+ILio2]CI8D=aWdDkJEWd0`1
+VLNE2^>C[f_FR=`nYG0ajK0
+R1
+w1747666708
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/key_filter.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/key_filter.v
+L0 3
+R2
+r1
+31
+R3
+R5
+!i10b 1
+!s100 7SbQORczW>2_2Z51]LdM02
+!s85 0
+!s108 1748789542.761000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/key_filter.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/key_filter.v|
+!s101 -O0
+vM24LC64
+!i10b 1
+!s100 6V8UN^nLzWS2L:<a7dl1L3
+IFOI5JDiNgXbe>SA2=kWfS0
+VYXM1[O=YaDMNXU8M0^Fk62
+R1
+w1747394594
+8C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/M24LC64.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/M24LC64.v
+L0 87
+R2
+r1
+!s85 0
+31
+!s108 1748789543.133000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/M24LC64.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim|C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/M24LC64.v|
+!s101 -O0
+R3
+Z6 !s92 -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim -O0
+n@m24@l@c64
+vmain_extend
+IUTGSO2mYlNjHNUb;h3OzZ1
+VgihDdae1G>M8kKZmEe<eF2
+R1
+w1747834989
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/main_extend.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/main_extend.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 LD4mG^737i>RkhAX08L0G0
+!s85 0
+!s108 1748789542.573000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/main_extend.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/main_extend.v|
+!s101 -O0
+vmove
+IEC35]]cTY:i[9HG:m1B`C2
+Vo?0ZU7L[B:V=?GLVGGe1l1
+R1
+w1745378962
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 3mX6eW?SmZnflKke4<1XO1
+!s85 0
+!s108 1748789542.538000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/move.v|
+!s101 -O0
+vsegment7
+I8OB6bKmzIHMWX41P[QGf;3
+Ve^:;OQi_mdc29IdJX028`0
+R1
+w1745201746
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/segment7.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/segment7.v
+L0 1
+R2
+r1
+31
+R3
+R4
+!i10b 1
+!s100 V31j0IWAA?ON1cY4_FK[D3
+!s85 0
+!s108 1748789542.503000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/segment7.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/show_limited/segment7.v|
+!s101 -O0
+vsram_data
+IVl_DNHHYU2G<=WEP=e3Uz0
+V@LU<0NYG]6d]h5iCh;jg30
+R1
+w1748161346
+8C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data/sram_data.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data/sram_data.v
+L0 39
+R2
+r1
+31
+R3
+!i10b 1
+!s100 5Q=E5O78eU6<aJ[WK;Q3U2
+!s85 0
+!s108 1748789543.030000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data/sram_data.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data|C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data/sram_data.v|
+!s101 -O0
+!s92 -vlog01compat -work work +incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/ip_core/sram_data -O0
+vtb_i2c_eeprom
+IlQAfcP`15k^ioibI`i;In3
+VIIVgZ@lW`dG;gGMih<NWa2
+R1
+w1748090397
+8C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v
+L0 2
+R2
+r1
+31
+R3
+!i10b 1
+!s100 h;kzjg_=86KH>OJVHMe<R3
+!s85 0
+!s108 1748789543.082000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim|C:/Users/User/Desktop/i2c_change_seq_final_7/quartus_prj/../sim/tb_i2c_eeprom.v|
+!s101 -O0
+R6
+vtemp_cal
+I4En>g<11Mhi@i<4@OIh9K2
+V9=GOi[R8JZnjXI00>JlAj3
+R1
+w1748789530
+8C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/temp_cal.v
+FC:/Users/User/Desktop/i2c_change_seq_final_7/rtl/temp_cal.v
+L0 1
+R2
+r1
+31
+R3
+R5
+!i10b 1
+!s100 gRI?KX[hYEjZ5TWRjo6Pf1
+!s85 0
+!s108 1748789542.432000
+!s107 C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/temp_cal.v|
+!s90 -reportprogress|300|-vlog01compat|-work|work|+incdir+C:/Users/User/Desktop/i2c_change_seq_final_7/rtl|C:/Users/User/Desktop/i2c_change_seq_final_7/rtl/temp_cal.v|
+!s101 -O0

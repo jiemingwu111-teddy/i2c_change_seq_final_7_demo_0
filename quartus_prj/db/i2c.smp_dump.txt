@@ -1,0 +1,37 @@
+
+State Machine - |i2c_eeprom|temp_cal:temp_cal_inst|state
+Name state.STOP state.RE_READ state.WAIT state.IDLE state.WAIT_RD 
+state.IDLE 0 0 0 0 0 
+state.WAIT 0 0 1 1 0 
+state.RE_READ 0 1 0 1 0 
+state.STOP 1 0 0 1 0 
+state.WAIT_RD 0 0 0 1 1 
+
+State Machine - |i2c_eeprom|i2c_ctrl:i2c_ctrl_inst|state
+Name state.ACK_M state.READ_B_H state.STOP state.N_ACK state.RD_DATA state.ACK_5 state.SEND_R_A state.START_2 state.ACK_4 state.WR_DATA state.ACK_3 state.SEND_B_L state.ACK_1 state.SEND_D_A state.START state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 
+state.START 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 
+state.SEND_D_A 0 0 0 0 0 0 0 0 0 0 0 0 0 1 0 1 
+state.ACK_1 0 0 0 0 0 0 0 0 0 0 0 0 1 0 0 1 
+state.SEND_B_L 0 0 0 0 0 0 0 0 0 0 0 1 0 0 0 1 
+state.ACK_3 0 0 0 0 0 0 0 0 0 0 1 0 0 0 0 1 
+state.WR_DATA 0 0 0 0 0 0 0 0 0 1 0 0 0 0 0 1 
+state.ACK_4 0 0 0 0 0 0 0 0 1 0 0 0 0 0 0 1 
+state.START_2 0 0 0 0 0 0 0 1 0 0 0 0 0 0 0 1 
+state.SEND_R_A 0 0 0 0 0 0 1 0 0 0 0 0 0 0 0 1 
+state.ACK_5 0 0 0 0 0 1 0 0 0 0 0 0 0 0 0 1 
+state.RD_DATA 0 0 0 0 1 0 0 0 0 0 0 0 0 0 0 1 
+state.N_ACK 0 0 0 1 0 0 0 0 0 0 0 0 0 0 0 1 
+state.STOP 0 0 1 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.READ_B_H 0 1 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+state.ACK_M 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 
+
+State Machine - |i2c_eeprom|bmp_ctrl:bmp_ctrl_inst|state
+Name state.STOP state.RD_TMP state.WAIT state.WR_CMD state.RD_CAL_DATA state.START state.IDLE 
+state.IDLE 0 0 0 0 0 0 0 
+state.START 0 0 0 0 0 1 1 
+state.RD_CAL_DATA 0 0 0 0 1 0 1 
+state.WR_CMD 0 0 0 1 0 0 1 
+state.WAIT 0 0 1 0 0 0 1 
+state.RD_TMP 0 1 0 0 0 0 1 
+state.STOP 1 0 0 0 0 0 1 
